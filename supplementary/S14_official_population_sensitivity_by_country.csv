@@ -1,0 +1,152 @@
+cycle,country,source,s_un_pct,s_official_pct,diff_pp,uncovered_pct,b_un_pct,b_official_pct,in_b_average
+2015,AUS,"ABS, estimated resident population (ERP_Q), 30 June",51.249,51.223,-0.026,9.39,59.5,59.22,True
+2015,AUT,"Eurostat demo_pjan, 1 January of the test year and the next",51.741,51.74,-0.0,16.63,58.11,58.11,True
+2015,BEL,"Eurostat demo_pjan, 1 January of the test year and the next",51.223,51.221,-0.001,7.06,56.84,56.82,True
+2015,CAN,"Statistics Canada, table 17-10-0005-01, 1 July",51.468,51.515,0.047,16.48,59.27,59.56,True
+2015,CHE,"Eurostat demo_pjan, 1 January of the test year and the next",51.368,51.368,0.0,3.83,33.26,33.27,True
+2015,CHL,"INE, estimates and projections base census 2017, 30 June",51.031,50.876,-0.155,20.64,54.0,53.24,True
+2015,COL,"DANE, projections base CNPV 2018 (July 2025 update), mid-year",50.914,51.003,0.089,25.37,61.58,61.93,True
+2015,CRI,"INEC, estimates and projections 1950-2100 (2024), 30 June",51.14,51.114,-0.025,36.53,54.51,54.44,True
+2015,CZE,"Eurostat demo_pjan, 1 January of the test year and the next",51.449,51.406,-0.043,6.5,53.01,52.35,True
+2015,DEU,"Eurostat demo_pjan, 1 January of the test year and the next",51.668,51.667,-0.001,4.17,69.64,69.62,True
+2015,DNK,"Eurostat demo_pjan, 1 January of the test year and the next",51.119,51.116,-0.002,11.03,58.25,58.23,True
+2015,ESP,"Eurostat demo_pjan, 1 January of the test year and the next",51.488,51.491,0.003,9.18,66.88,66.91,True
+2015,EST,"Eurostat demo_pjan, 1 January of the test year and the next",51.578,51.575,-0.003,7.21,58.9,58.86,True
+2015,FIN,"Eurostat demo_pjan, 1 January of the test year and the next",51.138,51.139,0.001,2.72,28.96,28.98,False
+2015,FRA,"Eurostat demo_pjan, 1 January of the test year and the next",51.377,51.281,-0.097,9.03,69.05,67.98,True
+2015,GBR,"Eurostat demo_pjan, 1 January of the test year and the next",51.287,51.294,0.007,16.04,53.93,53.97,True
+2015,GRC,"Eurostat demo_pjan, 1 January of the test year and the next",51.029,51.058,0.029,8.88,40.74,41.06,True
+2015,HUN,"Eurostat demo_pjan, 1 January of the test year and the next",51.364,51.387,0.022,10.44,62.19,62.4,True
+2015,IRL,"Eurostat demo_pjan, 1 January of the test year and the next",51.257,51.233,-0.024,4.81,50.42,49.92,True
+2015,ISL,"Eurostat demo_pjan, 1 January of the test year and the next",50.139,50.16,0.021,6.86,72.11,72.41,True
+2015,ISR,"CBS, Statistical Abstract table 2.3, annual average",51.241,51.241,0.0,6.26,84.66,84.66,True
+2015,ITA,"Eurostat demo_pjan, 1 January of the test year and the next",51.614,51.632,0.018,19.73,59.49,59.58,True
+2015,JPN,"Statistics Bureau, Population Estimates (1 October) and 2015 Census",51.49,51.368,-0.121,5.27,70.68,68.38,True
+2015,KOR,"MOIS resident registration, 31 December (nationals only)",52.284,52.241,-0.044,8.31,52.93,52.4,True
+2015,LTU,"Eurostat demo_pjan, 1 January of the test year and the next",51.571,51.796,0.226,9.8,59.13,61.43,True
+2015,LUX,"Eurostat demo_pjan, 1 January of the test year and the next",51.246,51.242,-0.003,12.44,62.43,62.4,True
+2015,LVA,"Eurostat demo_pjan, 1 January of the test year and the next",51.149,51.15,0.001,11.22,59.64,59.65,True
+2015,MEX,"CONAPO 2023, reconciliation 1950-2019 and projections 2020-2070, 1 July",50.681,50.537,-0.144,37.25,50.65,50.27,True
+2015,NLD,"Eurostat demo_pjan, 1 January of the test year and the next",51.185,51.184,-0.001,5.62,73.87,73.85,True
+2015,NOR,"Eurostat demo_pjan, 1 January of the test year and the next",51.38,51.381,0.001,8.74,59.1,59.12,True
+2015,NZL,"Stats NZ, estimated resident population DPE403903, 30 June",51.425,51.463,0.038,9.79,61.65,62.03,True
+2015,POL,"Eurostat demo_pjan, 1 January of the test year and the next",51.117,51.276,0.159,9.11,53.36,55.11,True
+2015,PRT,"Eurostat demo_pjan, 1 January of the test year and the next",51.117,51.116,-0.001,12.37,55.7,55.69,True
+2015,SVK,"Eurostat demo_pjan, 1 January of the test year and the next",51.13,51.127,-0.003,10.81,47.91,47.89,True
+2015,SVN,"Eurostat demo_pjan, 1 January of the test year and the next",51.667,51.663,-0.004,7.22,51.81,51.76,True
+2015,SWE,"Eurostat demo_pjan, 1 January of the test year and the next",51.685,51.685,0.0,6.4,69.66,69.67,True
+2015,TUR,"Eurostat demo_pjan, 1 January of the test year and the next",51.208,51.321,0.113,30.11,53.95,54.32,True
+2015,USA,"Census Bureau PEP, intercensal 2010-2020 and Vintage 2025, 1 July",51.581,51.255,-0.326,16.49,59.51,57.53,True
+2018,AUS,"ABS, estimated resident population (ERP_Q), 30 June",51.339,51.294,-0.045,10.55,55.69,55.26,True
+2018,AUT,"Eurostat demo_pjan, 1 January of the test year and the next",51.54,51.54,0.0,11.12,57.82,57.83,True
+2018,BEL,"Eurostat demo_pjan, 1 January of the test year and the next",51.228,51.228,0.0,6.35,71.64,71.65,True
+2018,CAN,"Statistics Canada, table 17-10-0005-01, 1 July",51.071,51.101,0.03,13.66,55.39,55.62,True
+2018,CHE,"Eurostat demo_pjan, 1 January of the test year and the next",51.483,51.483,-0.0,11.05,42.06,42.06,True
+2018,CHL,"INE, estimates and projections base census 2017, 30 June",50.942,50.859,-0.083,13.22,52.97,52.34,True
+2018,COL,"DANE, projections base CNPV 2018 (July 2025 update), mid-year",50.965,50.998,0.033,38.09,54.15,54.23,True
+2018,CRI,"INEC, estimates and projections 1950-2100 (2024), 30 June",51.162,50.894,-0.268,37.23,54.13,53.41,True
+2018,CZE,"Eurostat demo_pjan, 1 January of the test year and the next",51.375,51.39,0.016,4.57,57.16,57.5,True
+2018,DEU,"Eurostat demo_pjan, 1 January of the test year and the next",51.669,51.659,-0.01,0.66,-265.89,-267.4,False
+2018,DNK,"Eurostat demo_pjan, 1 January of the test year and the next",51.272,51.272,-0.0,12.22,60.09,60.08,True
+2018,ESP,"Eurostat demo_pjan, 1 January of the test year and the next",51.378,51.373,-0.005,8.25,59.69,59.63,True
+2018,EST,"Eurostat demo_pjan, 1 January of the test year and the next",50.939,50.94,0.001,6.87,63.33,63.35,True
+2018,FIN,"Eurostat demo_pjan, 1 January of the test year and the next",51.172,51.172,0.001,3.69,57.03,57.05,True
+2018,FRA,"Eurostat demo_pjan, 1 January of the test year and the next",51.274,51.261,-0.014,8.66,57.61,57.45,True
+2018,GBR,"Eurostat demo_pjan, 1 January of the test year and the next",51.31,51.302,-0.008,15.16,66.74,66.69,True
+2018,GRC,"Eurostat demo_pjan, 1 January of the test year and the next",51.7,51.527,-0.173,7.29,64.29,61.91,True
+2018,HUN,"Eurostat demo_pjan, 1 January of the test year and the next",51.337,51.305,-0.031,10.41,66.84,66.54,True
+2018,IRL,"Eurostat demo_pjan, 1 January of the test year and the next",50.783,50.887,0.103,9.14,61.4,62.53,True
+2018,ISL,"Eurostat demo_pjan, 1 January of the test year and the next",50.469,50.488,0.019,7.81,59.88,60.12,True
+2018,ISR,"CBS, Statistical Abstract table 2.3, annual average",51.123,51.114,-0.009,19.15,67.1,67.05,True
+2018,ITA,"Eurostat demo_pjan, 1 January of the test year and the next",51.542,51.532,-0.011,15.41,50.47,50.4,True
+2018,JPN,"Statistics Bureau, Population Estimates (1 October) and 2015 Census",51.506,51.353,-0.153,9.09,78.62,76.93,True
+2018,KOR,"MOIS resident registration, 31 December (nationals only)",52.052,52.054,0.002,11.89,49.3,49.32,True
+2018,LTU,"Eurostat demo_pjan, 1 January of the test year and the next",51.324,51.749,0.426,9.68,53.46,57.86,True
+2018,LUX,"Eurostat demo_pjan, 1 January of the test year and the next",51.615,51.614,-0.001,12.92,57.81,57.81,True
+2018,LVA,"Eurostat demo_pjan, 1 January of the test year and the next",51.198,51.194,-0.004,11.37,66.58,66.55,True
+2018,MEX,"CONAPO 2023, reconciliation 1950-2019 and projections 2020-2070, 1 July",50.733,50.526,-0.207,33.54,56.24,55.62,True
+2018,NLD,"Eurostat demo_pjan, 1 January of the test year and the next",51.214,51.209,-0.005,8.83,62.43,62.37,True
+2018,NOR,"Eurostat demo_pjan, 1 January of the test year and the next",51.187,51.187,-0.0,8.86,57.79,57.79,True
+2018,NZL,"Stats NZ, estimated resident population DPE403903, 30 June",51.352,51.404,0.052,11.22,58.93,59.39,True
+2018,POL,"Eurostat demo_pjan, 1 January of the test year and the next",51.182,51.297,0.115,9.97,62.1,63.26,True
+2018,PRT,"Eurostat demo_pjan, 1 January of the test year and the next",51.354,51.354,0.001,12.7,55.69,55.7,True
+2018,SVK,"Eurostat demo_pjan, 1 January of the test year and the next",51.334,51.334,0.0,13.79,61.81,61.81,True
+2018,SVN,"Eurostat demo_pjan, 1 January of the test year and the next",51.692,51.694,0.002,2.07,74.56,74.66,False
+2018,SWE,"Eurostat demo_pjan, 1 January of the test year and the next",51.737,51.74,0.003,14.26,62.04,62.06,True
+2018,TUR,"Eurostat demo_pjan, 1 January of the test year and the next",51.254,51.41,0.156,27.38,53.44,54.01,True
+2018,USA,"Census Bureau PEP, intercensal 2010-2020 and Vintage 2025, 1 July",51.571,51.204,-0.367,13.9,54.63,51.99,True
+2022,AUS,"ABS, estimated resident population (ERP_Q), 30 June",51.515,51.563,0.048,10.59,63.07,63.53,True
+2022,AUT,"Eurostat demo_pjan, 1 January of the test year and the next",51.085,51.286,0.201,11.2,51.6,53.39,True
+2022,BEL,"Eurostat demo_pjan, 1 January of the test year and the next",51.069,51.32,0.251,0.9,258.97,286.77,False
+2022,CAN,"Statistics Canada, table 17-10-0005-01, 1 July",50.836,51.504,0.668,7.89,49.78,58.25,True
+2022,CHE,"Eurostat demo_pjan, 1 January of the test year and the next",51.446,51.485,0.038,9.22,58.54,58.95,True
+2022,CHL,"INE, estimates and projections base census 2017, 30 June",51.033,50.871,-0.162,13.51,50.41,49.21,True
+2022,COL,"DANE, projections base CNPV 2018 (July 2025 update), mid-year",51.02,51.164,0.144,27.14,58.96,59.49,True
+2022,CRI,"INEC, estimates and projections 1950-2100 (2024), 30 June",51.061,51.044,-0.017,22.41,51.92,51.84,True
+2022,CZE,"Eurostat demo_pjan, 1 January of the test year and the next",51.275,51.39,0.115,8.51,57.2,58.55,True
+2022,DEU,"Eurostat demo_pjan, 1 January of the test year and the next",51.508,51.57,0.062,8.11,58.62,59.39,True
+2022,DNK,"Eurostat demo_pjan, 1 January of the test year and the next",51.143,51.14,-0.002,16.44,51.94,51.92,True
+2022,ESP,"Eurostat demo_pjan, 1 January of the test year and the next",51.386,51.451,0.066,9.59,59.69,60.38,True
+2022,EST,"Eurostat demo_pjan, 1 January of the test year and the next",51.721,51.704,-0.017,6.09,54.52,54.25,True
+2022,FIN,"Eurostat demo_pjan, 1 January of the test year and the next",51.064,51.086,0.021,4.85,52.44,52.89,True
+2022,FRA,"Eurostat demo_pjan, 1 January of the test year and the next",51.307,51.458,0.151,6.61,82.93,85.22,True
+2022,GBR,"ONS mid-year estimates (Nomis NM_2002_1), 30 June",51.243,51.333,0.09,3.09,64.77,67.7,True
+2022,GRC,"Eurostat demo_pjan, 1 January of the test year and the next",51.674,51.761,0.087,8.58,61.63,62.64,True
+2022,HUN,"Eurostat demo_pjan, 1 January of the test year and the next",51.315,51.298,-0.017,13.8,59.27,59.14,True
+2022,IRL,"Eurostat demo_pjan, 1 January of the test year and the next",51.266,51.139,-0.128,-2.26,52.73,58.39,False
+2022,ISL,"Eurostat demo_pjan, 1 January of the test year and the next",51.423,51.816,0.393,5.88,58.14,64.84,True
+2022,ISR,"CBS, Statistical Abstract table 2.3, annual average",51.273,51.271,-0.002,10.11,56.92,56.89,True
+2022,ITA,"Eurostat demo_pjan, 1 January of the test year and the next",51.53,51.625,0.095,13.27,67.25,67.97,True
+2022,JPN,"Statistics Bureau, Population Estimates (1 October) and 2015 Census",51.461,51.274,-0.187,7.95,71.59,69.24,True
+2022,KOR,"MOIS resident registration, 31 December (nationals only)",51.66,51.514,-0.146,-2.39,81.89,88.02,False
+2022,LTU,"Eurostat demo_pjan, 1 January of the test year and the next",50.852,50.855,0.003,7.54,67.08,67.13,True
+2022,LVA,"Eurostat demo_pjan, 1 January of the test year and the next",51.091,50.914,-0.178,14.99,60.26,59.08,True
+2022,MEX,"CONAPO 2023, reconciliation 1950-2019 and projections 2020-2070, 1 July",50.783,50.7,-0.083,36.47,57.44,57.22,True
+2022,NLD,"Eurostat demo_pjan, 1 January of the test year and the next",51.145,51.276,0.132,21.45,50.25,50.86,True
+2022,NOR,"Eurostat demo_pjan, 1 January of the test year and the next",51.286,51.286,0.001,8.99,50.58,50.58,True
+2022,NZL,"Stats NZ, estimated resident population DPE403903, 30 June",51.307,51.302,-0.005,9.92,57.75,57.7,True
+2022,POL,"Eurostat demo_pjan, 1 January of the test year and the next",51.256,51.255,-0.001,10.77,55.77,55.76,True
+2022,PRT,"Eurostat demo_pjan, 1 January of the test year and the next",50.987,50.979,-0.008,7.49,55.06,54.94,True
+2022,SVK,"Eurostat demo_pjan, 1 January of the test year and the next",51.409,51.29,-0.119,4.45,19.95,17.28,True
+2022,SVN,"Eurostat demo_pjan, 1 January of the test year and the next",51.189,51.536,0.348,0.43,12.0,92.49,False
+2022,SWE,"Eurostat demo_pjan, 1 January of the test year and the next",51.445,51.444,-0.001,10.86,57.05,57.04,True
+2022,TUR,"Eurostat demo_pjan, 1 January of the test year and the next",50.999,51.327,0.327,26.3,54.3,55.54,True
+2022,USA,"Census Bureau PEP, intercensal 2010-2020 and Vintage 2025, 1 July",51.535,51.193,-0.342,13.64,60.52,58.02,True
+2025,AUS,"ABS, estimated resident population (ERP_Q), 30 June",51.344,51.371,0.027,16.59,55.16,55.33,True
+2025,AUT,"Eurostat demo_pjan, 1 January of the test year and the next",51.345,51.633,0.288,20.33,57.49,58.91,True
+2025,BEL,"Eurostat demo_pjan, 1 January of the test year and the next",51.224,51.44,0.216,9.4,53.63,55.92,True
+2025,CAN,"Statistics Canada, table 17-10-0005-01, 1 July",50.926,51.421,0.496,4.23,51.17,62.88,True
+2025,CHE,"Eurostat demo_pjan, 1 January of the test year and the next",51.314,51.556,0.241,10.57,76.12,78.41,True
+2025,CHL,"INE, estimates and projections base census 2017, 30 June",50.948,50.88,-0.068,5.13,62.18,60.86,True
+2025,COL,"DANE, projections base CNPV 2018 (July 2025 update), mid-year",51.04,51.191,0.151,24.77,64.36,64.97,True
+2025,CRI,"INEC, estimates and projections 1950-2100 (2024), 30 June",51.084,51.151,0.067,26.99,55.49,55.73,True
+2025,CZE,"Eurostat demo_pjan, 1 January of the test year and the next",51.089,51.277,0.188,10.59,43.54,45.31,True
+2025,DEU,"Eurostat demo_pjan, 1 January of the test year and the next",51.397,51.674,0.277,6.87,40.16,44.18,True
+2025,DNK,"Eurostat demo_pjan, 1 January of the test year and the next",51.406,51.445,0.039,19.5,52.61,52.81,True
+2025,ESP,"Eurostat demo_pjan, 1 January of the test year and the next",51.538,51.659,0.12,12.16,55.78,56.77,True
+2025,EST,"Eurostat demo_pjan, 1 January of the test year and the next",51.05,50.955,-0.095,10.7,58.8,57.92,True
+2025,FIN,"Eurostat demo_pjan, 1 January of the test year and the next",51.123,51.102,-0.02,7.12,56.87,56.58,True
+2025,FRA,"Eurostat demo_pjan, 1 January of the test year and the next",51.17,51.512,0.342,12.01,52.47,55.32,True
+2025,GBR,"ONS mid-year estimates (Nomis NM_2002_1), 30 June",51.222,51.231,0.009,15.09,47.97,48.03,True
+2025,GRC,"Eurostat demo_pjan, 1 January of the test year and the next",51.223,52.126,0.902,4.78,68.32,87.21,True
+2025,HUN,"Eurostat demo_pjan, 1 January of the test year and the next",51.222,51.381,0.159,10.11,61.3,62.87,True
+2025,IRL,"Eurostat demo_pjan, 1 January of the test year and the next",51.114,51.522,0.408,6.5,79.28,85.56,True
+2025,ISL,"Eurostat demo_pjan, 1 January of the test year and the next",51.488,51.893,0.404,8.45,60.64,65.42,True
+2025,ISR,"CBS, Statistical Abstract table 2.3, annual average",51.176,51.166,-0.01,11.8,59.71,59.63,True
+2025,ITA,"Eurostat demo_pjan, 1 January of the test year and the next",51.433,51.565,0.133,12.11,65.9,67.0,True
+2025,JPN,"Statistics Bureau, Population Estimates (1 October) and 2015 Census",51.391,51.249,-0.142,13.93,50.48,49.46,True
+2025,KOR,"MOIS resident registration, 31 December (nationals only)",51.497,51.47,-0.026,6.66,56.65,56.25,True
+2025,LTU,"Eurostat demo_pjan, 1 January of the test year and the next",51.132,51.181,0.049,6.22,66.9,67.68,True
+2025,LUX,"Eurostat demo_pjan, 1 January of the test year and the next",51.269,51.568,0.299,8.51,54.26,57.77,True
+2025,LVA,"Eurostat demo_pjan, 1 January of the test year and the next",51.218,50.709,-0.508,18.67,58.0,55.27,True
+2025,MEX,"CONAPO 2023, reconciliation 1950-2019 and projections 2020-2070, 1 July",50.818,50.909,0.091,30.67,57.2,57.5,True
+2025,NLD,"Eurostat demo_pjan, 1 January of the test year and the next",51.162,51.507,0.346,15.89,56.93,59.11,True
+2025,NOR,"Eurostat demo_pjan, 1 January of the test year and the next",51.378,51.675,0.297,10.27,56.65,59.54,True
+2025,NZL,"Stats NZ, estimated resident population DPE403903, 30 June",51.498,51.556,0.058,13.36,53.41,53.84,True
+2025,POL,"Eurostat demo_pjan, 1 January of the test year and the next",51.263,51.208,-0.055,10.85,56.7,56.19,True
+2025,PRT,"Eurostat demo_pjan, 1 January of the test year and the next",50.753,50.877,0.124,6.08,65.32,67.36,True
+2025,SVK,"Eurostat demo_pjan, 1 January of the test year and the next",51.29,51.371,0.081,7.82,77.69,78.73,True
+2025,SVN,"Eurostat demo_pjan, 1 January of the test year and the next",51.229,51.388,0.159,6.64,51.35,53.75,True
+2025,SWE,"Eurostat demo_pjan, 1 January of the test year and the next",51.506,51.565,0.06,8.65,53.79,54.48,True
+2025,TUR,"Eurostat demo_pjan, 1 January of the test year and the next",50.936,51.323,0.387,27.76,64.45,65.84,True
+2025,USA,"Census Bureau PEP, intercensal 2010-2020 and Vintage 2025, 1 July",51.482,51.158,-0.324,14.53,70.21,67.98,True
