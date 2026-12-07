@@ -1,0 +1,33 @@
+iso,year,ref_date,age,sex,pop,type,source_url,table_id
+JPN,2016,2016-10-01,15,F,573,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2016,2016-10-01,15,M,603,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2016,2016-10-01,16,F,582,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2016,2016-10-01,16,M,616,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2018,2018-10-01,15,F,548,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2018,2018-10-01,15,M,579,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2018,2018-10-01,16,F,567,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2018,2018-10-01,16,M,598,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2019,2019-10-01,15,F,544,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2019,2019-10-01,15,M,573,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2019,2019-10-01,16,F,548,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2019,2019-10-01,16,M,580,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032166839&fileKind=0,人口推計 第1表 補間補正(平成27年・令和2年国勢調査) statInfId 000032166839
+JPN,2022,2022-10-01,15,F,528,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040045487&fileKind=0,人口推計 第1表 statInfId 000040045487
+JPN,2022,2022-10-01,15,M,556,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040045487&fileKind=0,人口推計 第1表 statInfId 000040045487
+JPN,2022,2022-10-01,16,F,524,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040045487&fileKind=0,人口推計 第1表 statInfId 000040045487
+JPN,2022,2022-10-01,16,M,551,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040045487&fileKind=0,人口推計 第1表 statInfId 000040045487
+JPN,2023,2023-10-01,15,F,532,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040166025&fileKind=0,人口推計 第1表 statInfId 000040166025
+JPN,2023,2023-10-01,15,M,559,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040166025&fileKind=0,人口推計 第1表 statInfId 000040166025
+JPN,2023,2023-10-01,16,F,528,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040166025&fileKind=0,人口推計 第1表 statInfId 000040166025
+JPN,2023,2023-10-01,16,M,556,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040166025&fileKind=0,人口推計 第1表 statInfId 000040166025
+JPN,2024,2024-10-01,15,M,549,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040268910&fileKind=0,人口推計 第1表 statInfId 000040268910
+JPN,2024,2024-10-01,15,F,522,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040268910&fileKind=0,人口推計 第1表 statInfId 000040268910
+JPN,2024,2024-10-01,16,M,559,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040268910&fileKind=0,人口推計 第1表 statInfId 000040268910
+JPN,2024,2024-10-01,16,F,532,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040268910&fileKind=0,人口推計 第1表 statInfId 000040268910
+JPN,2014,2014-10-01,15,M,604,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000029025950&fileKind=0,人口推計 第1表 (平成26年10月1日) statInfId 000029025950
+JPN,2014,2014-10-01,15,F,576,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000029025950&fileKind=0,人口推計 第1表 (平成26年10月1日) statInfId 000029025950
+JPN,2014,2014-10-01,16,M,613,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000029025950&fileKind=0,人口推計 第1表 (平成26年10月1日) statInfId 000029025950
+JPN,2014,2014-10-01,16,F,585,census-based estimate,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000029025950&fileKind=0,人口推計 第1表 (平成26年10月1日) statInfId 000029025950
+JPN,2015,2015-10-01,15,M,615314,census,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031784248&fileKind=0,平成27年国勢調査 最終報告書 第13表 statInfId 000031784248
+JPN,2015,2015-10-01,15,F,580245,census,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031784248&fileKind=0,平成27年国勢調査 最終報告書 第13表 statInfId 000031784248
+JPN,2015,2015-10-01,16,M,615201,census,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031784248&fileKind=0,平成27年国勢調査 最終報告書 第13表 statInfId 000031784248
+JPN,2015,2015-10-01,16,F,581786,census,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031784248&fileKind=0,平成27年国勢調査 最終報告書 第13表 statInfId 000031784248
